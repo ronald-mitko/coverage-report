@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  /* Advantage Solutions Brand Colors */
+  --color-cream: #FFF3E3;
+  --color-adv-green-1: #AFFFD7;
+  --color-adv-green-2: #00C48D;
+  --color-adv-green-3: #007B4E;
+  --color-adv-green-4: #14332D;
+  --color-adv-purple-1: #D8C7F4;
+  --color-adv-purple-2: #AD96E9;
+  --color-adv-purple-3: #7348C6;
+  --color-adv-orange-1: #FECC97;
+  --color-adv-orange-2: #FFB653;
+  --color-adv-orange-3: #FF9527;
+  --color-adv-yellow-1: #F9E285;
+  --color-adv-yellow-2: #FEDC00;
+  --color-adv-yellow-3: #FFCF00;
+
+  /* Typography */
+  --font-sans: "Factor A", Arial, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-cream text-adv-green-4 antialiased;
+    font-size: 16px;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold;
+  }
+  h1 {
+    font-size: 24px;
+  }
+  h2 {
+    font-size: 20px;
+  }
+  h3 {
+    font-size: 18px;
+  }
+}
